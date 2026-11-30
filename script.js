@@ -31,6 +31,6 @@ signupDialog.addEventListener("click", (event) => {
 
 signupForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  formMessage.textContent = "Danke dir! Wir melden uns mit den nächsten Terminen.";
+  formMessage.textContent = "Demo: Deine Anfrage wurde nicht versendet.";
   signupForm.reset();
 });
